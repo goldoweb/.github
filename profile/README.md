@@ -1,6 +1,6 @@
 <!-- À placer dans le repo public manulasnier-web/.github → profile/README.md -->
 
-# Manu Lasnier — Développement web & e-commerce
+# Goldoweb - Manu Lasnier — Développement web & e-commerce
 
 Développeur web et intégrateur depuis plus de 15 ans, basé dans le Lot-et-Garonne, en remote partout en France.
 
